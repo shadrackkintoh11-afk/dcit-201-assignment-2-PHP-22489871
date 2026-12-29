@@ -40,4 +40,39 @@ php q4-abstraction/index.php
 All PHP files were checked using the PHP syntax checker. Each question was also executed locally using PHP CLI.
 
 ## AI Use Declaration
+## GitHub Repository
+https://github.com/shadrackkintoh11-afk/dcit-201-assignment-2-PHP-22489871
+
+## Explanation of OOP Principles
+
+### 1. Encapsulation
+Encapsulation protects data by keeping class properties private and allowing controlled access through methods.
+
+### 2. Inheritance
+Inheritance allows a child class to reuse and extend the properties and methods of a parent class.
+
+### 3. Polymorphism
+Polymorphism allows different classes to implement the same interface while providing their own behavior.
+
+### 4. Abstraction
+Abstraction hides implementation details and provides a common structure through abstract classes and interfaces.
+
 AI assistance was used to help develop, explain and test parts of this assignment. The code was reviewed and executed locally using PHP.
+
+
+## GitHub Repository
+https://github.com/shadrackkintoh11-afk/dcit-201-assignment-2-PHP-22489871
+
+## Explanation of OOP Principles
+
+### 1. Encapsulation
+Encapsulation protects data by keeping class properties private and allowing controlled access through methods.
+
+### 2. Inheritance
+Inheritance allows a child class to reuse and extend the properties and methods of a parent class.
+
+### 3. Polymorphism
+Polymorphism allows different classes to implement the same interface while providing their own behavior.
+
+### 4. Abstraction
+Abstraction hides implementation details and provides a common structure through abstract classes and interfaces.
